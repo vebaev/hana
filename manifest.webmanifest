@@ -1,0 +1,22 @@
+{
+  "name": "Hana · Японски",
+  "short_name": "Hana",
+  "lang": "bg",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#f8f8f4",
+  "background_color": "#f8f8f4",
+  "icons": [
+    {
+      "src": "hana-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "hana-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
